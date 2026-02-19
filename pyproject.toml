@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langchain-blindfold"
+version = "0.1.0"
+description = "LangChain integration for Blindfold PII detection and protection"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "Blindfold", email = "hello@blindfold.dev"},
+]
+keywords = ["langchain", "pii", "blindfold", "privacy", "gdpr", "hipaa", "ai-safety", "llm"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "langchain-core>=0.3.0",
+    "blindfold-sdk>=1.3.0",
+]
+
+[project.urls]
+Homepage = "https://blindfold.dev"
+Documentation = "https://docs.blindfold.dev"
+Repository = "https://github.com/blindfold-dev/langchain-blindfold"
+
+[tool.setuptools.packages.find]
+include = ["langchain_blindfold*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
